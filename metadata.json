@@ -1,0 +1,8 @@
+{
+  "name": "Remix UNGFind",
+  "description": "Imported from GitHub: Firman144p/UNGFind",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
